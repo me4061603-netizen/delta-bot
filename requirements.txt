@@ -1,5 +1,0 @@
-streamlit
-faiss-cpu
-numpy
-sentence-transformers
-scikit-learn
